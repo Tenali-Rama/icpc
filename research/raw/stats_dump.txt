@@ -1,0 +1,108 @@
+== problems per contest
+Counter({'amritapuri-2022': 13, 'amritapuri-2024': 12, 'kanpur-2024': 12, 'amritapuri-2019': 11, 'amritapuri-2025': 11, 'kanpur-2025': 11, 'amritapuri-2020': 11, 'kanpur-2022': 11, 'kanpur-2019': 10, 'kanpur-2020': 10, 'kanpur-2023': 9})
+
+== topics overall (each problem's first 4 tags counted)
+math: 70
+game_theory: 42
+graphs_traversal: 34
+strings: 23
+number_theory: 21
+trees: 20
+geometry: 18
+sorting: 12
+binary_search: 9
+constructive: 8
+unknown: 8
+combinatorics: 7
+two_pointers_sliding_window: 7
+ad_hoc_observation: 6
+dp: 6
+flow_matching: 4
+shortest_paths: 4
+greedy: 4
+data_structures: 4
+bitmask: 3
+mst: 2
+implementation: 1
+
+== topics by region-year (primary tag = first)
+('amritapuri', '2019') {'strings': 2, 'binary_search': 1, 'math': 3, 'unknown': 1, 'graphs_traversal': 2, 'geometry': 1, 'trees': 1}
+('amritapuri', '2020') {'greedy': 1, 'dp': 2, 'graphs_traversal': 5, 'math': 2, 'combinatorics': 1}
+('amritapuri', '2022') {'math': 1, 'two_pointers_sliding_window': 1, 'unknown': 3, 'trees': 2, 'geometry': 1, 'graphs_traversal': 3, 'binary_search': 1, 'sorting': 1}
+('amritapuri', '2024') {'math': 6, 'unknown': 2, 'number_theory': 2, 'game_theory': 2}
+('amritapuri', '2025') {'math': 6, 'sorting': 1, 'graphs_traversal': 3, 'game_theory': 1}
+('kanpur', '2019') {'number_theory': 2, 'unknown': 2, 'dp': 1, 'sorting': 1, 'geometry': 1, 'graphs_traversal': 2, 'combinatorics': 1}
+('kanpur', '2020') {'math': 1, 'graphs_traversal': 2, 'geometry': 1, 'sorting': 1, 'game_theory': 1, 'number_theory': 2, 'trees': 1, 'greedy': 1}
+('kanpur', '2022') {'number_theory': 1, 'graphs_traversal': 1, 'game_theory': 5, 'greedy': 1, 'trees': 1, 'strings': 1, 'math': 1}
+('kanpur', '2023') {'number_theory': 2, 'sorting': 3, 'geometry': 2, 'math': 1, 'binary_search': 1}
+('kanpur', '2024') {'strings': 6, 'number_theory': 1, 'combinatorics': 1, 'graphs_traversal': 2, 'math': 1, 'sorting': 1}
+('kanpur', '2025') {'math': 2, 'graphs_traversal': 3, 'strings': 2, 'number_theory': 1, 'game_theory': 1, 'combinatorics': 1, 'dp': 1}
+
+== per-problem solve data (contests with accepts)
+amritapuri-2019 ? Coloring Intervals 35 36.0 easy
+amritapuri-2019 ? What is this, a crossover episode 4 10.53 hard
+amritapuri-2019 ? A Complex Graph Problem 0 0.0 
+amritapuri-2019 ? Expected Candies 43 12.11 easy
+amritapuri-2019 ? The Fools Who Dream 0 0.0 
+amritapuri-2019 ? Mortgage 6 15.25 hard
+amritapuri-2019 ? Permutation Distance 1 7.69 hard
+amritapuri-2019 ? Polygon Containment 8 26.67 medium
+amritapuri-2019 ? Sufficiently different string 208 31.6 easy
+amritapuri-2019 ? Rooted Tree Graph 19 26.39 medium
+amritapuri-2019 ? Usain Bolt vs Tiger 348 30.59 easy
+amritapuri-2025 J Varied Subsequences 96 66.01 easy
+amritapuri-2025 L X To Y 15 10.19 easy
+amritapuri-2025 C Path Pair Maximization 7 7.41 medium
+amritapuri-2025 D Point Mirror 10 20.41 medium
+amritapuri-2025 E Preventative Measures 6 33.33 medium
+amritapuri-2025 B Fair Removals 116 45.95 easy
+amritapuri-2025 F Red Green Game 56 33.15 easy
+amritapuri-2025 G Score Queries 3 42.86 hard
+amritapuri-2025 H Segment Elimination 3 33.33 hard
+amritapuri-2025 I Sequence Domination 3 50.0 hard
+amritapuri-2025 K XOR Product MST 5 31.58 hard
+kanpur-2019 ? Convolution 25 9.62 easy
+kanpur-2019 ? Beauty and The Array 1 33.33 hard
+kanpur-2019 ? IPL Begins 6 46.15 medium
+kanpur-2019 ? Is This a Give Away 56 17.13 easy
+kanpur-2019 ? K-Prob 5 26.32 medium
+kanpur-2019 ? Nicks Landing 0 0.0 
+kanpur-2019 ? Minimize the Distance 0 0.0 
+kanpur-2019 B Prime-partite Graph 7 8.43 easy
+kanpur-2019 ? Walk 4 steps 5 83.33 hard
+kanpur-2019 ? Weighted Necklace 3 50.0 hard
+kanpur-2025 A Array Balancing 90  easy
+kanpur-2025 B Bicycle Coloring 10  medium
+kanpur-2025 C Edge Elimination 99  easy
+kanpur-2025 D Empty Intersection 101  easy
+kanpur-2025 F Minimize Minimum 57  medium
+kanpur-2025 E Merging Maximum 2  hard
+kanpur-2025 G Penny Pinching 4  hard
+kanpur-2025 H Prefix Game 44  medium
+kanpur-2025 J Recursion 3  hard
+kanpur-2025 K Tree Hail Conjecture 81  easy
+amritapuri-2020 ? Thanos The Teacher 721  easy
+amritapuri-2020 ? The Invasion of Balaji 539  easy
+amritapuri-2020 ? Hackerland 391  easy
+amritapuri-2020 ? Peace, Freedom, Justice and Securit 137  easy
+amritapuri-2020 ? Lord of the Group 81  medium
+amritapuri-2020 ? DFS Sequences 16  medium
+amritapuri-2020 ? Blizzard Blitz 12  hard
+amritapuri-2020 ? The Lag 3  hard
+amritapuri-2020 ? A Cubical Romance 1  hard
+kanpur-2020 A LIS Count 3 0.01 hard
+kanpur-2020 B Colorful Graph Counting 0 0.0 
+kanpur-2020 C Rock and Roll 132 0.447 medium
+kanpur-2020 D A Splash of Rain 266 0.902 easy
+kanpur-2020 E Shelter Home 2 0.007 hard
+kanpur-2020 F Loba's Revenge 2 0.007 hard
+kanpur-2020 G K-ary Game 44 0.149 medium
+kanpur-2020 H At Least Once 135 0.458 easy
+kanpur-2020 I Caching Research 0 0.0 
+kanpur-2020 J Sorting Again 288 0.976 easy
+
+== rank-position vs difficulty (onsite/mirror letter data)
+amritapuri-2025 [('B', '116'), ('C', '7'), ('D', '10'), ('E', '6'), ('F', '56'), ('G', '3'), ('H', '3'), ('I', '3'), ('J', '96'), ('K', '5'), ('L', '15')]
+kanpur-2019 [('B', '7')]
+kanpur-2025 [('A', '90'), ('B', '10'), ('C', '99'), ('D', '101'), ('E', '2'), ('F', '57'), ('G', '4'), ('H', '44'), ('J', '3'), ('K', '81')]
+kanpur-2020 [('A', '3'), ('B', '0'), ('C', '132'), ('D', '266'), ('E', '2'), ('F', '2'), ('G', '44'), ('H', '135'), ('I', '0'), ('J', '288')]

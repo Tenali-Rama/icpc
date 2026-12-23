@@ -1,0 +1,13 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Build/output artifacts
+output/*
+*.log
+
+# OS / editor junk
+.DS_Store
+Thumbs.db

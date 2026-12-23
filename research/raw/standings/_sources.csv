@@ -1,0 +1,27 @@
+contest,type,url,replay,source_hash,bytes
+amritapuri-2019,standings,https://icpc.global/regionals/finder/AMP-2020/standings,https://icpc-contest-archive.github.io/replay-2/a/amritapuri/amritapuri-2019/standings/api-20260904/standings.html,497bea56506b,48209
+amritapuri-2020,scoreboard,https://codedrills.io/contests/icpc-amritapuri-2020-regional-round/scoreboard,,1fdc4cfe277d,0
+amritapuri-2021,standings,https://icpc.global/regionals/finder/AMP-2022/standings,https://icpc-contest-archive.github.io/replay-2/a/amritapuri/amritapuri-2021/standings/api-20260904/standings.html,f835a99d9135,21475
+amritapuri-2022,standings,https://icpc.global/regionals/finder/AMP-2023/standings,https://icpc-contest-archive.github.io/replay-2/a/amritapuri/amritapuri-2022/standings/api-20260904/standings.html,b620e79f6343,17690
+amritapuri-2023,standings,https://icpc.global/regionals/finder/AMP-2024/standings,https://icpc-contest-archive.github.io/replay-3/a/amritapuri/amritapuri-2023/standings/api-20260904/standings.html,0df09f9d3eef,32135
+amritapuri-2024,standings,https://amritaicpc.in/final-rank-list,https://icpc-contest-archive.github.io/replay-3/a/amritapuri/amritapuri-2024/external-standings/2026-04-15-external/content.html,8fe93630fda5,22020
+amritapuri-2024,standings,https://icpc.global/regionals/finder/AMP-2025/standings,https://icpc-contest-archive.github.io/replay-3/a/amritapuri/amritapuri-2024/standings/api-20261113/standings.html,c2e1001a267b,33019
+amritapuri-2025,standings,https://amritaicpc.in/archive/icpc_Amritapuri_2025/onsite-ranklist,https://icpc-contest-archive.github.io/replay-11/a/amritapuri/amritapuri-2025/standings/20261115-live-9d080c31/page.html,c05f3f751c20,43616
+amritapuri-2025,standings,https://amritaicpc.in/archive/icpc_Amritapuri_2025/prelims-ranklist,https://icpc-contest-archive.github.io/replay-11/a/amritapuri/amritapuri-2025/standings/20261115-live-65961b48/page.html,e3feb8853e69,43460
+amritapuri-2025,standings,https://amritaicpc.in/data/Ranklist Asia Amritapuri Regionals 2025(Tentative)-1.pdf,https://icpc-contest-archive.github.io/replay-11/a/amritapuri/amritapuri-2025/standings/20260203-wayback-65ca0d2f/page.pdf,2c6cdbb9cb8f,228801
+amritapuri-2025,standings,https://icpc.global/regionals/finder/AMP-2026/standings,https://icpc-contest-archive.github.io/replay-11/a/amritapuri/amritapuri-2025/standings/api-20261113/standings.html,7491ae93485b,45567
+amritapuri-2025,winners,https://amritaicpc.in/archive/icpc_Amritapuri_2025/halloffame,https://icpc-contest-archive.github.io/replay-11/a/amritapuri/amritapuri-2025/rankings/20261123-live-e4122688/page.html,aa76ec1ce3ea,57244
+kanpur-2019,standings,https://kanpur.indiaicpc.in/Kanpur_Ranklist.pdf,https://icpc-contest-archive.github.io/replay-2/a/kanpur/kanpur-2019/standings/20240705-wayback-07d97e18/Kanpur_Ranklist.pdf,dd755c89398f,253714
+kanpur-2019,standings,https://icpc.global/regionals/finder/Asia-Kanpur-2020/standings,https://icpc-contest-archive.github.io/replay-2/a/kanpur/kanpur-2019/standings/api-20261113/standings.html,b948fbd822a7,17536
+kanpur-2020,scoreboard,https://algo.codemarshal.org/contests/kanpur_2020/standings,https://icpc-contest-archive.github.io/replay-2/a/kanpur/kanpur-2020/scoreboard/2026-09-01-wayback-eff90c36/page.html,f57ca2a79f08,475333
+kanpur-2020,standings,http://kanpur.indiaicpc.in/Result.pdf,,2aaba4483ea4,0
+kanpur-2020,standings,https://icpc.global/regionals/finder/Asia-Kanpur-Mathura-2021/standings,https://icpc-contest-archive.github.io/replay-2/a/kanpur/kanpur-2020/standings/api-20261113/standings.html,88a654343910,51935
+kanpur-2022,standings,https://icpc.global/regionals/finder/ICPC-Mathura-2023/standings,https://icpc-contest-archive.github.io/replay-2/a/mathura/mathura-2022/standings/api-20261113/standings.html,d9bf497d2fe9,22636
+kanpur-2022,standings,https://kanpurarchive2022.indiaicpc.in/?page_id=724,https://icpc-contest-archive.github.io/replay-2/a/mathura/mathura-2022/standings/2026-09-01-live-52fec046/page.html,d8b845c2aa02,62001
+kanpur-2023,standings,https://kanpur.indiaicpc.in/?page_id=1091,https://icpc-contest-archive.github.io/replay-3/a/kanpur/kanpur-2023/standings/20261116-live-8d281121/page.html,1966fdd6bdf9,103820
+kanpur-2023,standings,https://icpc.global/regionals/finder/Asia-Kanpur-2024/standings,https://icpc-contest-archive.github.io/replay-3/a/kanpur/kanpur-2023/standings/api-20261113/standings.html,fe57f8a1607d,15676
+kanpur-2024,standings,http://kanpur.indiaicpc.in/index.php?page=results2024,https://icpc-contest-archive.github.io/replay-3/a/kanpur/kanpur-2024/standings/20261116-live-cd0ca4e5/page.html,2d87caafb90b,103869
+kanpur-2024,standings,https://kanpur.indiaicpc.in/?page_id=1250,https://icpc-contest-archive.github.io/replay-3/a/kanpur/kanpur-2024/standings/20241225-wayback-4fa5b8fa/page.html,5866a837aea6,212092
+kanpur-2024,standings,https://icpc.global/regionals/finder/Asia-Kanpur-2025/standings,https://icpc-contest-archive.github.io/replay-3/a/kanpur/kanpur-2024/standings/api-20261113/standings.html,e42611293a83,17889
+kanpur-2025,scoreboard,http://kanpur.indiaicpc.in/ranklist25.pdf,https://icpc-contest-archive.github.io/replay-11/a/kanpur/kanpur-2025/external-standings/2026-04-15-external/content.pdf,cb73db1744d5,19939
+kanpur-2025,standings,https://icpc.global/regionals/finder/Asia-Kanpur-2026/standings,https://icpc-contest-archive.github.io/replay-11/a/kanpur/kanpur-2025/standings/api-20261113/standings.html,b8ce89835954,16041

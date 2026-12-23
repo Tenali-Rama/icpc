@@ -1,0 +1,212 @@
+                                                              ICPC Asia Regional Contest – Kanpur Site 2025
+                                                                                           Official Onsite Ranklist
+
+Rank                           Institution                                 Team               Score        Time       Penalty   A   B   C   D   E   F   G   H   I   J   K
+
+ 1     Indian Institute of Technology - Kharagpur                       Div4Maxxer            900         14:09:08      5       ✔   ✔   ✔   ✔   ✔   ✔   ✔   ✔   —   —   ✔
+
+ 2     Indian Institute of Technology - Roorkee                   Malai Chaap Extra Masala    800         13:43:58      6       ✔   ✔   ✔   ✔   —   ✔   ✔   ✔   —   —   ✔
+
+ 3     Indian Institute of Technology - Bombay                           just_better          800         13:56:11      4       ✔   —   ✔   ✔   ✔   ✔   —   ✔   —   ✔   ✔
+
+ 4     Indian Institute of Technology (ISM), Dhanbad                     AC || AFK            800         14:16:53      2       ✔   ✔   ✔   ✔   —   ✔   ✔   ✔   —   —   ✔
+
+ 5     Indian Institute of Technology, Madras                             O_HELL              700         10:45:19      3       ✔   ✔   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 6     Indian Institute of Technology - Indore                        Azkaban ke Kaidi        700         10:56:04      6       ✔   ✔   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 7     BITS-Pilani, Hyderabad Campus                                    #1frombits.h          700         11:21:54      2       ✔   ✔   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 8     Indian Institute of Technology - Ropar                             OnlyYou             700         11:43:56      3       ✔   ✔   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 9     Indian Institute of Technology - Delhi                        Retirement Home          700         12:15:24      1       ✔   —   ✔   ✔   —   ✔   ✔   ✔   —   —   ✔
+
+ 10    Indian Institute of Technology - Varanasi                       Peri Peri Fries        700         13:18:23      5       ✔   ✔   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 11    Indian Institute of Technology - Kanpur                        WA.on.pretest.4         700         13:54:18      8       ✔   ✔   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 12    Indian Institute of Technology - Guwahati                      CAT in the HAT          700         14:07:25      7       ✔   —   ✔   ✔   —   ✔   —   ✔   —   ✔   ✔
+
+ 13    International Institute of Information Technology -          Khokhla Ghudsawaar        700         14:48:23      10      ✔   ✔   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+       Bangalore
+ 14    Birla Institute of Technology and Science, Pilani Campus         phirse lite lo        700         15:43:35      9       ✔   —   ✔   ✔   —   ✔   —   ✔   —   ✔   ✔
+
+ 15    Indian Institute of Information Technology, Lucknow                 Stone              600         03:30:59      0       ✔   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 16    International Institute of Information Technology,                aalsi teen           600         04:52:20      0       ✔   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+       Hyderabad
+ 17    Indian Institute of Technology - Kharagpur                  youwannaplay?letsplay      600         05:09:15      2       ✔   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 18    Indian Institute of Technology - Patna                            ITI_Bihta            600         05:54:39      1       ✔   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 19    IIIT-Delhi                                                     Weak Testcase           600         07:34:55      7       ✔   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 20    Indian Institute of Technology - Mandi                             exHAM               600         08:54:08      4       ✔   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 21    Indian Institute of Technology - Guwahati                      Kaaju Kishmish          600         09:35:24      2       ✔   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 22    Indian Institute of Information Technology Allahabad               Inteqam             600         09:38:22      2       ✔   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 23    Indian Institute of Technology - Varanasi                        SIGKILLers            600         09:59:04      5       ✔   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 24    Indian Institute of Technology - Kanpur                          Litti Chokers         600         10:04:05      3       ✔   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 25    Indian Institute of Technology - Patna                            WhoCares             600         10:26:26      3       ✔   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 26    Indian Institute of Technology - Hyderabad                        ACSepted             600         11:23:49      4       ✔   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 27    Indian Institute of Technology - Gandhinagar                      maniACs              600         11:42:06      2       ✔   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 28    School of Engineering and Applied Science, Ahmedabad             TeraByteMe            600         11:57:06      2       ✔   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+       University
+ 29    Birla Institute of Technology, Mesra                              Trie Again           600         12:08:38      4       ✔   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+Rank                           Institution                             Team           Score    Time      Penalty   A   B   C   D   E   F   G   H   I   J   K
+
+ 30    Jaypee Institute of Information Technology                     BLWs            600     12:21:05     3       ✔   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 31    Indian Institute of Technology - Indore                   The Segmentors       600     12:58:33     8       ✔   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 32    Ajay Kumar garg engineering college                          SetBits111        600     12:59:41     5       ✔   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 33    INDIAN INSTITUTE OF INFORMATION TECHNOLOGY                  OddOneOut          600     16:06:06     11      ✔   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+       RANCHI
+ 34    IIIT Vadodara                                                GreedyBits        600     16:51:46     4       ✔   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 35    Army Institute of Technology                              qChaltiHaiPavan      600     17:25:24     15      ✔   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 36    Punjab Engineering College Chandigarh                           G2A            600     17:35:20     4       ✔   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 37    Delhi Technological University(Formerly DCE)                    AKA            600     18:15:46     9       ✔   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 38    Nirma University                                           Namaste World       500     06:16:44     0       ✔   —   ✔   ✔   —   ✔   —   —   —   —   ✔
+
+ 39    Indian Institute of Technology, Madras                      The Blasters       500     07:11:08     1       ✔   —   ✔   ✔   —   ✔   —   —   —   —   ✔
+
+ 40    Indian Institute of Technology Bhilai                    Chomsky's Disciples   500     07:59:18     2       ✔   —   ✔   ✔   —   —   —   ✔   —   —   ✔
+
+ 41    Indian Institute of Information Technology, Sri City,         mdspan           500     08:34:59     1       ✔   —   ✔   ✔   —   ✔   —   —   —   —   ✔
+       Chittoor
+ 42    Kalinga Institute Of Industrial Technology,Bhubaneswar     Katta_Fighters      500     09:50:47     2       ✔   —   ✔   ✔   —   ✔   —   —   —   —   ✔
+
+ 43    Institute of Engineering & Technology, Lucknow             Maa Anjaneya        500     10:16:24     5       ✔   —   ✔   ✔   —   —   —   ✔   —   —   ✔
+
+ 44    Indian Institute of Technology - Delhi                      Algo Queens        500     10:57:11     3       ✔   —   ✔   ✔   —   ✔   —   —   —   —   ✔
+
+ 45    Indian Institute of Technology - Roorkee                 blue_Blazer_Black     500     10:58:30     1       ✔   —   ✔   ✔   —   ✔   —   —   —   —   ✔
+
+ 46    Indian Institute of Information Technology Allahabad            Level          500     11:02:58     5       ✔   —   ✔   ✔   —   ✔   —   —   —   —   ✔
+
+ 47    The LNM Institute of Information Technology                    Titanic         500     11:28:34     4       ✔   —   ✔   ✔   —   ✔   —   —   —   —   ✔
+
+ 48    Indian Institute of Information Technology Pune              Multivitamin      500     11:30:55     5       ✔   —   ✔   ✔   —   ✔   —   —   —   —   ✔
+
+ 49    Indian Institute Of Technology Jodhpur                      CrystaLMatH        500     12:02:12     3       ✔   —   ✔   ✔   —   ✔   —   —   —   —   ✔
+
+ 50    IIIT-Delhi                                                  subtasks here      500     12:03:47     4       —   —   ✔   ✔   —   ✔   —   ✔   —   —   ✔
+
+ 51    Nirma University                                            Eternal Force      500     12:04:25     1       ✔   —   ✔   ✔   —   ✔   —   —   —   —   ✔
+
+ 52    Pimpri Chinchwad College of Engineering                    PurpleSector3       500     12:44:27     3       ✔   —   ✔   ✔   —   ✔   —   —   —   —   ✔
+
+ 53    PDPM Indian Institute of Information Technology Design      SayMyName          500     12:56:42     6       ✔   —   ✔   ✔   —   ✔   —   —   —   —   ✔
+       & Manufacturing, Jabalpur
+ 54    National Institute of Technology, Jamshedpur                Lost&Found         500     13:16:04     1       ✔   —   ✔   ✔   —   ✔   —   —   —   —   ✔
+
+ 55    Motilal Nehru National Institute of Technology -          Segment Threee       500     13:31:23     5       ✔   —   ✔   ✔   —   ✔   —   —   —   —   ✔
+       Allahabad
+
+ 56    Dhirubhai Ambani Institute of Information and               Syntax Terror      500     13:52:10     7       ✔   —   ✔   ✔   —   —   —   ✔   —   —   ✔
+       Communication Technology, Gandhinagar
+
+ 57    Jalpaiguri Government Engineering College- Maulana          threesixnine       500     14:31:25     3       ✔   —   ✔   ✔   —   ✔   —   —   —   —   ✔
+       Abul Kalam Azad University of Technology
+ 58    Walchand College of Engineering, Sangli                  Divide & Conquerors   500     18:14:12     12      ✔   —   ✔   ✔   —   —   —   ✔   —   —   ✔
+
+ 59    Jaipur Engineering College & Research Centre             System Testing 2.0    500     19:33:50     10      ✔   —   ✔   ✔   —   ✔   —   —   —   —   ✔
+
+ 60    Harcourt Butler Technical University, Kanpur                   ALL_IN          400     04:09:48     0       —   —   ✔   ✔   —   —   —   ✔   —   —   ✔
+Rank                           Institution                                Team           Score    Time      Penalty   A   B   C   D   E   F   G   H   I   J   K
+
+ 61    Jadavpur University                                             PretestOne        400     05:04:10     1       ✔   —   ✔   ✔   —   —   —   —   —   —   ✔
+
+ 62    Indian Institute of Technology - Hyderabad                  traveling salesman    400     05:17:38     0       ✔   —   ✔   ✔   —   —   —   —   —   —   ✔
+
+ 63    BITS-Pilani, Goa Campus                                            JMD1           400     05:47:50     0       ✔   —   ✔   ✔   —   —   —   —   —   —   ✔
+
+ 64    Indian Institute of Technology - Bombay                            O(3)           400     05:57:06     1       ✔   —   ✔   ✔   —   —   —   —   —   —   ✔
+
+ 65    National Institute of Technology Tiruchirappalli           Paneer_Butter_Masala   400     06:03:15     0       ✔   —   ✔   ✔   —   —   —   —   —   —   ✔
+
+ 66    Vardhaman College of Engineering                                 Phoenix          400     06:07:12     4       ✔   —   ✔   ✔   —   —   —   ✔   —   —   —
+
+ 67    Sant Longowal Institute of Engineering and Technology           iitLongowal       400     06:11:36     4       ✔   —   ✔   ✔   —   —   —   —   —   —   ✔
+
+ 68    Bits Pilani, Digital                                            Tech Team         400     06:30:55     1       ✔   —   ✔   ✔   —   —   —   —   —   —   ✔
+
+ 69    Indian Institute of Technology - Delhi                         TuntunMausi        400     06:51:06     2       ✔   —   ✔   ✔   —   —   —   —   —   —   ✔
+
+ 70    M.S. Ramaiah Institute of Technology                             TRIEfecta        400     06:54:44     3       ✔   —   ✔   ✔   —   —   —   —   —   —   ✔
+
+ 71    Lakshmi Narain College of Technology                          Byte me harder      400     07:24:00     3       ✔   —   ✔   ✔   —   —   —   —   —   —   ✔
+
+ 72    International Institute of Information Technology - Naya         NIMBUS           400     07:48:23     3       ✔   —   ✔   ✔   —   —   —   —   —   —   ✔
+       Raipur
+ 73    Indian Institute of Information Technology, Sonepat               3 Idiots        400     08:11:04     4       ✔   —   ✔   ✔   —   —   —   —   —   —   ✔
+
+ 74    Indian Institute of Information Technology Allahabad           Cheesecake         400     08:48:47     0       ✔   —   ✔   ✔   —   —   —   —   —   —   ✔
+
+ 75    National Institute of Technology, Patna                      Lords of the North   400     08:56:18     7       ✔   —   ✔   ✔   —   ✔   —   —   —   —   —
+
+ 76    Indian Institute of Technology - Guwahati                       chocolava         400     09:03:05     1       ✔   —   ✔   ✔   —   —   —   —   —   —   ✔
+
+ 77    JSS Academy Of Technical Education                                Autistic        400     09:27:32     3       ✔   —   ✔   ✔   —   —   —   —   —   —   ✔
+
+ 78    Graphic Era Hill University Bhimtal                           Internship_reqd     400     09:33:03     3       ✔   —   ✔   ✔   —   —   —   —   —   —   ✔
+
+ 79    Netaji Subhas University Of Technology                            Cipher          400     11:07:08     3       ✔   —   ✔   ✔   —   —   —   —   —   —   ✔
+
+ 80    National Institute of Technology, Durgapur                      Ctrl+Alt+AC       400     12:51:41     13      ✔   —   ✔   ✔   —   ✔   —   —   —   —   —
+
+ 81    BITS-Pilani, Goa Campus                                        VersionZero        300     03:00:28     0       ✔   —   ✔   ✔   —   —   —   —   —   —   —
+
+ 82    KIET GROUP OF INSTITUTIONS                                     NP-Hardcore        300     03:42:22     0       ✔   —   ✔   ✔   —   —   —   —   —   —   —
+
+ 83    Atal Bihari Vajpayee-Indian Institute of Information              O(NO)           300     04:17:03     0       —   —   ✔   ✔   —   —   —   —   —   —   ✔
+       Technology and Management Gwalior
+ 84    Veermata Jijabai Technological Institute                           vorp           300     04:39:41     1       ✔   —   ✔   ✔   —   —   —   —   —   —   —
+
+ 85    National Institute of Technology, Kurukshetra                      3 Ace          300     04:42:12     1       ✔   —   ✔   ✔   —   —   —   —   —   —   —
+
+ 86    Manipal University Jaipur                                          Apex           300     05:22:04     2       ✔   —   ✔   ✔   —   —   —   —   —   —   —
+
+ 87    National Institute of Technology Rourkela                      NP Complete        300     05:30:45     1       —   —   ✔   ✔   —   —   —   —   —   —   ✔
+
+ 88    IIT Bhubaneswar                                                 KingNaitik        300     05:54:54     2       —   —   ✔   ✔   —   —   —   —   —   —   ✔
+
+ 89    Indian Institute of Technology Goa                               The Fool         300     06:18:50     4       ✔   —   ✔   ✔   —   —   —   —   —   —   —
+
+ 90    Indian Institute of Information Technology Kota                  SilkSong         300     06:23:39     3       —   —   ✔   ✔   —   —   —   —   —   —   ✔
+
+ 91    National Institute of Technology, Raipur                    The Lost Semicolon    300     07:16:25     4       ✔   —   ✔   ✔   —   —   —   —   —   —   —
+
+ 92    Indian Institute of Technology (ISM), Dhanbad              Aloo patagobi baigan   300     07:23:37     4       ✔   —   ✔   ✔   —   —   —   —   —   —   —
+Rank                           Institution                           Team        Score    Time      Penalty   A   B   C   D   E   F   G   H   I   J   K
+
+ 93    Indian Institute of Information Technology, Dharwad          2b||!2b      300     07:42:08     3       ✔   —   ✔   ✔   —   —   —   —   —   —   —
+
+ 94    Indian Institute of Information Technology Bhopal            CoderX       300     08:14:16     4       ✔   —   ✔   ✔   —   —   —   —   —   —   —
+
+ 95    Indian Institute of Engineering Science and Technology,     3A Rated      300     08:38:55     9       ✔   —   ✔   ✔   —   —   —   —   —   —   —
+       Shibpur
+ 96    IIIT Vadodara-International Campus Diu                        3bots       200     03:27:54     5       —   —   ✔   ✔   —   —   —   —   —   —   —
+
+ 97    Thapar Institute of Engineering & Technology              Code Alchemy    200     04:06:38     3       —   —   ✔   ✔   —   —   —   —   —   —   —
+
+ 98    ABES Engineering College                                    We!=npos      200     04:42:13     2       ✔   —   —   ✔   —   —   —   —   —   —   —
+
+ 99    VIT Bhopal University                                     HeadsAndTails   200     05:32:20     9       —   —   ✔   ✔   —   —   —   —   —   —   —
+
+100    National Institute of Technology, Silchar                    Zerobit      200     05:37:55     8       —   —   ✔   ✔   —   —   —   —   —   —   —
+
+101    National Institute of Technology, Hamirpur                 nith coders    100     01:16:40     0       —   —   —   ✔   —   —   —   —   —   —   —
+

@@ -1,0 +1,1419 @@
+   Problem
+  Discussion
+
+
+
+Final Over
+
+Mex Median
+
+Longest
+strictly
+increasing
+sequence
+
+Knockout
+                ICPC Amritapuri Regionals 2022 Solutions
+Miracles
+
+Rectangle
+Intersection
+
+No Enemy
+
+Make It Zero
+
+Finding the
+best possible
+partners
+
+Maximum
+Bitwise OR
+
+Minimal
+Increasing
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                       1 / 40
+   Problem
+  Discussion                                                       Final Over
+Final Over
+
+Mex Median
+
+Longest
+strictly
+increasing
+sequence
+
+Knockout        Problem
+Miracles
+
+Rectangle
+                Given the number of runs (X ) required by a team to win in the
+Intersection    final over of a cricket match, and the results of the first five
+No Enemy
+                balls of the over, decide if they can win on the last ball.
+Make It Zero
+
+Finding the
+best possible
+partners
+                Author: Janmansh
+Maximum
+Bitwise OR
+
+Minimal
+Increasing
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                                          2 / 40
+   Problem
+  Discussion                                                        Final Over
+Final Over
+
+Mex Median
+
+Longest
+strictly
+increasing
+sequence        Solution
+Knockout
+Miracles          • Here in the problem, we are asked whether the batting
+Rectangle
+Intersection
+                    team can win or not if it needs X runs in final over.
+No Enemy          • We know that in 1 ball maximum 6 runs can be made and
+Make It Zero        an over has 6 balls.
+Finding the
+best possible
+                  • So, we just need to check if the difference of X and sum of
+partners
+                    runs made in first 5 balls is less than or equal to 6 or not.
+Maximum
+Bitwise OR
+
+Minimal
+Increasing
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                                           3 / 40
+   Problem
+  Discussion                                                    Mex Median
+Final Over
+
+Mex Median
+
+Longest
+strictly
+increasing
+sequence
+
+Knockout
+Miracles
+                Problem
+Rectangle       Given an array A, find the MEX of the medians of all its
+Intersection
+
+No Enemy
+                subarrays.
+Make It Zero
+
+Finding the     Author: Aryan
+best possible
+partners
+
+Maximum
+Bitwise OR
+
+Minimal
+Increasing
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                                       4 / 40
+   Problem
+  Discussion                                                    Mex Median
+Final Over
+
+Mex Median
+
+Longest
+strictly
+increasing
+sequence        Solution
+Knockout
+Miracles          • According to the definition, the median will always be one
+Rectangle           element of the chosen subarray.
+Intersection
+
+No Enemy
+                  • We can choose all length one subarray to get all elements
+Make It Zero        present in the given array.
+Finding the       • All the other subarray median will be one among these.
+best possible
+partners
+                  • So, finding the MEX of a given array is enough.
+Maximum
+Bitwise OR
+
+Minimal
+Increasing
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                                         5 / 40
+   Problem
+  Discussion                       Longest strictly increasing sequence
+Final Over
+
+Mex Median
+
+Longest
+strictly
+increasing
+sequence
+
+Knockout        Problem
+Miracles
+
+Rectangle
+                Given an array b of length n, find an array a of length N such
+Intersection    that bi is the length of the longest increasing subsequence of
+No Enemy        [a1 , a2 , . . . , ai ].
+Make It Zero
+
+Finding the
+best possible   Author: Aryan
+partners
+
+Maximum
+Bitwise OR
+
+Minimal
+Increasing
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                                         6 / 40
+   Problem
+  Discussion                      Longest strictly increasing sequence
+Final Over
+
+Mex Median
+
+Longest
+strictly
+increasing
+sequence
+                Solution
+Knockout
+Miracles
+                  • There are many valid solutions.
+Rectangle
+Intersection      • One of the solutions is to choose a = b, and then check if
+No Enemy
+                    it satisfies the given LIS conditions.
+Make It Zero
+                  • It can be proven that if the answer is YES, the a = b will
+Finding the
+best possible
+partners
+                    also satisfy this.
+Maximum
+Bitwise OR
+
+Minimal
+Increasing
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                                         7 / 40
+   Problem
+  Discussion                                           Knockout Miracles
+Final Over
+
+Mex Median
+
+Longest
+strictly
+increasing
+sequence
+                Problem
+Knockout        N teams play a knockout tournament, with team i being the
+Miracles
+                i-th strongest team.
+Rectangle
+Intersection    You’re given the bracket of the tournament. For each team i,
+No Enemy        find the smallest number of miracles (i.e, matches where a
+Make It Zero    weaker team beats a stronger one) required for it to win the
+Finding the
+best possible
+                whole tournament.
+partners
+
+Maximum
+Bitwise OR      Author: Aryan
+Minimal
+Increasing
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                                           8 / 40
+   Problem
+  Discussion                                            Knockout Miracles
+Final Over
+
+Mex Median
+
+Longest
+strictly
+                Solution
+increasing
+sequence          • Let’s say we want to find the minimum number of miracles
+Knockout
+Miracles            for team i to win.
+Rectangle         • By exchanging arguments, we can prove that it’s always
+Intersection
+
+No Enemy
+                    optimal for miracles to happen in matches team i plays if
+Make It Zero
+                    required.
+Finding the       • We can do a dfs first to win winners of each subtree,
+best possible
+partners            assuming no miracles.
+Maximum
+Bitwise OR
+                  • This gives us O(N 2 ) solution where we visit all ancestors
+Minimal             of team i where miracle must happen.
+Increasing
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                                         9 / 40
+   Problem
+  Discussion                                             Knockout Miracles
+Final Over
+
+Mex Median
+
+Longest         Solution (continued)
+strictly
+increasing
+sequence          • Now, we need a list of all winners of other siblings subtree
+Knockout
+Miracles            of ancestors.
+Rectangle         • In this list we need no of elements < i.
+Intersection
+
+No Enemy
+                  • We can maintain this list in ordered set/pbds.
+Make It Zero      • We should left subtree winner, while moving down to the
+Finding the
+best possible
+                    right subtree during DFS, and remove it while up the DFS.
+partners
+                  • Vice versa when moving up/down in left subtree.
+Maximum
+Bitwise OR        • When we reach the leaf node, we can query no of
+Minimal
+Increasing
+                    elements less than < i, in pbds.
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                                          10 / 40
+   Problem
+  Discussion                                        Rectangle Intersection
+Final Over
+
+Mex Median
+
+Longest
+strictly
+increasing
+sequence
+
+Knockout        Problem
+Miracles
+                Given N and 0 ≤ K ≤ N2 , find a multi-set of N rectangles,
+                                          
+Rectangle
+Intersection    such that there are exactly K unordered pairs of rectangles that
+No Enemy
+                intersect.
+Make It Zero
+
+Finding the
+best possible
+partners
+                Author: Jatin Yadav
+Maximum
+Bitwise OR
+
+Minimal
+Increasing
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                                         11 / 40
+   Problem
+  Discussion                                        Rectangle Intersection
+Final Over
+
+Mex Median
+
+Longest
+strictly
+increasing
+                Solution
+sequence
+
+Knockout
+                  • There exist a lot of different approaches.
+Miracles
+                  • One way is to find a solution recursively:
+Rectangle
+Intersection      • If K < N − 1, let’s make the rectangle 1 ≤ i ≤ K + 1 have
+No Enemy
+                    corner cells (1, i)and(1, i + 1). For i > K + 1, let the
+Make It Zero
+                    rectangle i be the single cell (i, i) .
+Finding the
+best possible     • If K ≥ N − 1, let one rectangle have corners (1, 1) and
+partners
+
+Maximum
+                    (1000, 1000), and then recursively find N − 1 rectangles
+Bitwise OR          with K − N + 1 intersections.
+Minimal
+Increasing
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                                      12 / 40
+   Problem
+  Discussion                                                      No Enemy
+Final Over
+
+Mex Median
+
+Longest
+strictly
+increasing
+sequence        Problem
+Knockout
+Miracles        Given a 2 − D grid and N people, every person has an initial
+Rectangle       position and direction. Every minute they rotate 90 degrees
+Intersection
+                anti-clockwise. You have to perform operations such that no
+No Enemy
+                two people see each other. In one operation you can rotate a
+Make It Zero
+                person by 180 degrees. Minimize the number of operations.
+Finding the
+best possible
+partners
+
+Maximum         Author: Chaithanya Shyam
+Bitwise OR
+
+Minimal
+Increasing
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                                           13 / 40
+   Problem
+  Discussion                                                         No Enemy
+Final Over
+                Solution
+Mex Median
+
+Longest           • Let us say two people are ”adjacent” if there is a
+strictly
+increasing          horizontal or vertical line from one to the other such that
+sequence
+                    no other person is in between them. Let us say L, R are
+Knockout
+Miracles            horizontal directions and U, D are vertical directions.
+Rectangle
+Intersection
+                  • Here are a few observations:
+No Enemy
+                      • Two non-adjacent people won’t become enemies.
+                      • If there are two adjacent people and one of them is facing
+Make It Zero
+
+Finding the
+                        in a horizontal direction and the other is facing in a
+best possible           vertical direction then they won’t become enemies.
+partners
+                      • If two adjacent people are in the same horizontal/vertical
+Maximum
+Bitwise OR              direction but they are facing the same way then they won’t
+Minimal                 become enemies.
+Increasing            • If two adjacent people are in the same horizontal/vertical
+Graph
+                        positions and they are facing opposite ways then they will
+Exam
+Requirements            become enemies at some point in time.
+Talk That
+Talk                                                                           14 / 40
+   Problem
+  Discussion                                                      No Enemy
+Final Over      Solution (continued)
+Mex Median
+
+Longest           • Now we can model the problem as a graph.
+strictly
+increasing        • Every person corresponds to a vertex.
+sequence
+
+Knockout          • We add an edge between two people if they are adjacent
+Miracles
+                    and facing the same horizontal direction or the same
+Rectangle
+Intersection        vertical direction.
+No Enemy          • For every connected component in this graph let there be
+Make It Zero
+                    x people facing a particular direction and y people facing
+Finding the
+best possible       the opposite direction.
+partners
+                  • We need to make every person in this component face the
+Maximum
+Bitwise OR          same direction, because if this is not the case then there
+Minimal
+Increasing
+                    will be two adjacent people that are facing opposite
+Graph               directions. These two people will become enemies at some
+Exam
+Requirements
+                    point in time.
+Talk That         • So we necessarily need at least min(x, y ) operations.
+Talk                                                                       15 / 40
+   Problem
+  Discussion                                                      No Enemy
+Final Over
+
+Mex Median
+                Solution (continued)
+Longest
+strictly
+increasing        • It can easily be seen that min(x, y ) is also sufficient to
+sequence
+                    prevent any enemies for every component to get the
+Knockout
+Miracles            minimum number of operations.
+Rectangle
+Intersection
+                  • Since every component is independent we only need to get
+No Enemy            the sum of min(x, y ) for every component.
+Make It Zero      • This can easily be done in linear time using
+Finding the
+best possible
+                    BFS/DFS/DSU.
+partners
+                  • To add edges to the graph we can store the points based
+Maximum
+Bitwise OR          on their x/y coordinates in a vector of vectors after using
+Minimal             coordinate compression OR use a map of vectors.
+Increasing
+Graph             • Overall time complexity is O(N log N)
+Exam
+Requirements
+
+Talk That
+Talk                                                                        16 / 40
+   Problem
+  Discussion                                                  Make It Zero
+Final Over
+
+Mex Median
+
+Longest
+strictly
+increasing
+sequence        Problem
+Knockout
+Miracles        You have an array A with n elements. In one move, you can
+Rectangle       choose a non zero element x from A, and subtract x from all
+Intersection
+                elements ≥ x in A. What is the minimum number of moves
+No Enemy
+                needed to make all elements of A equal to 0.
+Make It Zero
+                1 ≤ N ≤ 42, 1 ≤ Ai ≤ 42.
+Finding the
+best possible
+partners
+
+Maximum         Author: Vaibhav Tulsyan
+Bitwise OR
+
+Minimal
+Increasing
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                                          17 / 40
+   Problem
+  Discussion                                                       Make It Zero
+Final Over
+
+Mex Median
+                Solution
+Longest
+strictly
+                  • In one move, we can always reduce the highest set bit in
+increasing
+sequence
+                    the binary representation of some element of A.
+Knockout          • If the highest set bit is k, choose x = the smallest value
+Miracles
+                    ≥ 2k in A.
+Rectangle
+Intersection      • So, we can always solve the problem in 6 moves.
+No Enemy
+                  • Let F (h, l) be the maximum number of reachable states
+Make It Zero
+
+Finding the
+                    starting at an array with maximum value h, and making l
+best possible
+partners
+                    moves.
+Maximum           • When you apply a move x, the new maximum becomes
+Bitwise OR
+                    ≤ max(x − 1, h − x)
+Minimal
+Increasing
+Graph
+                  • Therefore, F (h, l) ≤ 2(F (h − 1, l − 1) + F (h − 2, l − 1) + ..)
+                  • F (h, l) ≤ 2l × hl
+                                       
+Exam
+Requirements
+
+Talk That
+Talk                                                                              18 / 40
+   Problem
+  Discussion                                                  Make It Zero
+Final Over
+
+Mex Median
+
+Longest
+strictly
+                Solution(continued)
+increasing
+sequence
+                  • An array can be made zero in one move if and only if it
+Knockout
+Miracles            has at max one distinct non zero element.
+Rectangle         • An array can be made zero in two moves if and only if it
+Intersection
+
+No Enemy
+                    has ≤ 2 distinct non zero elements, or has 3 distinct non
+Make It Zero        zero elements a, b, a + b, for some a, b.
+Finding the       • So, let’s run a bfs upto depth 3,and from there we can
+best possible
+partners            figure out whether answer can be 4 or 5. Else, the answer
+Maximum
+Bitwise OR
+                    is 6.
+                  • The number of states is F (42, 3) ≤ 23 42       5
+                                                               
+Minimal                                                       3 < 10 .
+Increasing
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                                       19 / 40
+   Problem
+  Discussion                        Finding the best possible partners
+Final Over
+
+Mex Median
+
+Longest
+strictly
+increasing
+                Problem
+sequence
+                A kingdom has N men and N women. Initially, the i-th man is
+Knockout
+Miracles        matched with the i-th women.
+Rectangle
+Intersection
+                You are given each man’s preference order of the women. Man
+No Enemy
+                i can be matched with woman j only if woman j is not a worse
+Make It Zero
+                match than his initial one.
+Finding the     Find, for each i, the best possible match man i can have in
+best possible
+partners        some valid matching.
+Maximum
+Bitwise OR
+
+Minimal
+                Author: Mukesh
+Increasing
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                                      20 / 40
+   Problem
+  Discussion                         Finding the best possible partners
+Final Over
+
+Mex Median
+                Solution
+Longest
+strictly
+increasing
+                  • Let Pi,j denote the j-th highest preference of man i.
+sequence
+                  • Clearly, if k is the index such that Pi,k = i, all j > k can
+Knockout
+Miracles            be ignored.
+Rectangle
+Intersection      • Model this as a graph on 2N vertices; N each for the men
+No Enemy            and women. Add a directed edge from man i to woman j
+Make It Zero        if they can be matched.
+Finding the       • Note that if man i is to be matched with woman j, then:
+best possible
+partners              • If man j can be matched with woman i, there’s no issue.
+Maximum               • Otherwise, man j must be matched with some other
+Bitwise OR
+                        woman, say k.
+Minimal
+Increasing            • This then necessitates a new match for man k, and so on
+Graph
+                        until some man is matched with woman i.
+Exam
+Requirements
+
+Talk That
+Talk                                                                          21 / 40
+   Problem
+  Discussion                        Finding the best possible partners
+Final Over
+
+Mex Median      Solution (continued)
+Longest
+strictly
+increasing
+                  • Let this sequence of ’replacement’ matches be
+sequence            i → x1 → x2 → . . . → xm → i, where:
+Knockout              • Man i is matched with woman x1
+Miracles
+                      • Man xj is matched with woman xj+1 for 1 ≤ j < m
+Rectangle
+Intersection          • Man xm is matched with woman i
+No Enemy
+                  • Notice that this is possible only when each of the m + 1
+Make It Zero
+                    corresponding directed edges exist in the graph we created
+Finding the
+best possible       initially.
+partners
+
+Maximum
+                  • Analyze the structure of the edges and note that this is
+Bitwise OR          quite similar to a directed cycle.
+Minimal
+Increasing        • In fact, if we add a directed edge from woman i to man i
+Graph
+                    for each i, this is indeed a directed cycle!
+Exam
+Requirements
+
+Talk That
+Talk                                                                       22 / 40
+   Problem
+  Discussion                         Finding the best possible partners
+Final Over
+                Solution (continued)
+Mex Median
+
+Longest
+strictly
+                  • In particular, note that if there exists a directed cycle
+increasing
+sequence
+                    containing man i and woman j, then there exists a valid
+Knockout
+                    matching where man i is paired with woman j.
+Miracles
+                  • So, our task reduces to finding, for each man, his highest
+Rectangle
+Intersection        preference woman that such that a cycle contains them
+No Enemy            both.
+Make It Zero
+                  • Given the specific structure of our graph, man i and
+Finding the
+best possible       woman j lie a common directed cycle if and only if they lie
+partners
+                    in the same strongly connected component.
+Maximum
+Bitwise OR        • So, compute the SCCs of the directed graph we created,
+Minimal
+Increasing
+                    then find for each man the highest preference woman who
+Graph
+                    lies in his SCC.
+Exam
+Requirements      • Overall time complexity is O(N 2 ).
+Talk That
+Talk                                                                        23 / 40
+   Problem
+  Discussion                                           Maximum Bitwise OR
+Final Over
+
+Mex Median
+
+Longest
+strictly
+increasing
+                Problem
+sequence
+                Given an array A = A1 , A2 , . . . AN and Q queries. Each query
+Knockout
+Miracles        consists of X , Y . Let B to be the subarray AX , . . . AY . In one
+Rectangle       move you can choose a value x from B, and replace x by
+Intersection
+
+No Enemy
+                x ⊕ (x − 2i ) for some i with 2i ≤ x.
+Make It Zero
+                You want to maximize the bitwise OR of all values in B, and
+Finding the
+                determine the minimum number of moves required for this
+best possible
+partners
+                purpose.
+Maximum
+Bitwise OR
+
+Minimal
+                Authors: Jatin Garg, Jatin Yadav
+Increasing
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                                              24 / 40
+   Problem
+  Discussion                                         Maximum Bitwise OR
+Final Over
+
+Mex Median
+                Solution
+Longest
+strictly
+increasing        • When we apply a move x → (x ⊕ (x − 2i )), we get 2i if the
+sequence
+                    bit i is set in x, else we get a value that has exactly bits
+Knockout
+Miracles            [i, j] set, where j is the smallest bit > i that is set in x.
+Rectangle
+Intersection
+                  • If the highest set bit over all values is k, then no matter
+No Enemy            what we do, we can not set any bit > k.
+Make It Zero      • But we can always set all the bits ≤ k. To do so, choose
+Finding the
+best possible
+                    any element x with k th bit set. First, replace x by
+partners            x ⊕ (x − 2k ) = 2k . Now replace 2k by
+Maximum
+Bitwise OR
+                    2k ⊕ (2k − 20 ) = 2k+1 − 1
+Minimal           • So the maximum possible answer is 2k+1 − 1, and is
+Increasing
+Graph               achievable in ≤ 2 moves.
+Exam
+Requirements
+
+Talk That
+Talk                                                                          25 / 40
+   Problem
+  Discussion                                          Maximum Bitwise OR
+Final Over
+
+Mex Median      Solution(continued)
+Longest
+strictly          • If initial bitwise OR is 2k+1 − 1 itself, then number of
+increasing
+sequence            moves required is 0. Else, we need to decide if we can get
+Knockout
+Miracles
+                    away with only 1 move.
+Rectangle         • Let l be the lowest bit and r be the highest bit ≤ k not
+Intersection
+                    set in any value.
+No Enemy
+
+Make It Zero
+                  • Let’s call a value special if there is a bit that is set in only
+Finding the         that value. We’ll treat special values separately.
+best possible
+partners          • It is easy to find all the special values in O(log M), by
+Maximum             precomputing the next position containing a given bit for
+Bitwise OR
+
+Minimal
+                    every index.
+Increasing
+Graph
+                  • We can succeed by applying a move on a non-special value
+Exam                x, if and only if all bits in the range [l, r ] are 0 in x.
+Requirements
+
+Talk That
+Talk                                                                             26 / 40
+   Problem
+  Discussion                                         Maximum Bitwise OR
+Final Over
+
+Mex Median
+
+Longest
+strictly        Solution(continued)
+increasing
+sequence
+                  • Determining whether there exists such a value is doable by
+Knockout
+Miracles            storing for every r , a segtree with min operation over an
+Rectangle
+Intersection
+                    array whose i th value is the largest bit b ≤ r contained in
+No Enemy
+                    Ai .
+Make It Zero      • Consider a special value x. If a bit j is only contained in x,
+Finding the         then we need to make sure that the j th bit remains set
+best possible
+partners            even after the operation.
+Maximum
+Bitwise OR
+                  • So, we must select a value i ≤ l such that j is the smallest
+Minimal             bit > l set to 1 in x.
+Increasing
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                                           27 / 40
+   Problem
+  Discussion                                  Minimal Increasing Graph
+Final Over
+
+Mex Median
+
+Longest
+strictly
+increasing
+sequence
+
+Knockout        Problem
+Miracles
+
+Rectangle
+                Given a permutation P, find the minimum possible edges in a
+Intersection    directed graph with N nodes, such that node j is reachable
+No Enemy
+                from node i in the graph if and only if i < j and Pi < Pj
+Make It Zero
+
+Finding the
+best possible
+partners
+                Authors: Vaibhav Gosain, Jatin Yadav
+Maximum
+Bitwise OR
+
+Minimal
+Increasing
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                                      28 / 40
+   Problem
+  Discussion                                    Minimal Increasing Graph
+Final Over
+
+Mex Median
+
+Longest         Solution
+strictly
+increasing
+sequence
+                  • Clearly, an edge (i, j) is mandatory if i < j, Pi < Pj , and
+Knockout            there doesn’t exist a i < k < j, with Pi < Pk < Pj .
+Miracles
+                  • Also the set of mandatory edges is sufficient to satisfy the
+Rectangle
+Intersection        reachability criteria. This can be proved using induction
+No Enemy
+                    on j − i.
+Make It Zero
+                  • If i < j and Pi < Pj , either (i, j) is mandatory and we are
+Finding the
+best possible       done or there exists a i < k < j with Pi < Pk < Pj , and
+partners
+
+Maximum
+                    we can go i → k → j.
+Bitwise OR
+                  • So, the problem reduces to finding the number of
+Minimal
+Increasing          mandatory edges.
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                                          29 / 40
+   Problem
+  Discussion                                    Minimal Increasing Graph
+Final Over
+
+Mex Median      Solution (continued)
+Longest
+strictly          • We use divide and conquer to solve this efficiently.
+increasing
+sequence
+                  • Suppose we want to find the number of mandatory edges
+Knockout
+Miracles            (i, j) satisfying L ≤ i < j ≤ R.
+                  • Let M = L+R
+                                    
+Rectangle
+Intersection                       2   . First, recursively find the number of
+No Enemy
+                    mandatory edges in [L, M] and [M + 1, R] respectively.
+Make It Zero      • Now, we need to find the number of mandatory edges
+Finding the         (i, j) with L ≤ i ≤ M, and M < j ≤ R.
+best possible
+partners          • For each L ≤ i ≤ M, let
+Maximum
+Bitwise OR          Fi = min{Pk : i < k ≤ M, Pk > Pi }, that is the minimum
+Minimal             value greater than Pi to its right. These values can be
+Increasing
+Graph               found in O(M − L + 1) by iterating over the indices i in
+Exam                decreasing order of Pi , and finding suffix minimums.
+Requirements
+
+Talk That
+Talk                                                                        30 / 40
+   Problem
+  Discussion                                   Minimal Increasing Graph
+Final Over
+
+Mex Median      Solution (continued)
+Longest
+strictly          • Similarly, for each M < j ≤ R, let
+increasing
+sequence            Gj = max{Pk : M < k < j, Pk < Pj }
+Knockout
+Miracles          • Note that (i, j) is mandatory if and only if
+Rectangle           Gj < Pi < Pj < Fi .
+Intersection
+
+No Enemy
+                  • For each L ≤ k ≤ R, store Hk = Fk , if k ≤ M , and
+Make It Zero        Hk = Pk otherwise.
+Finding the       • Iterate on k in decreasing order of Hk . Doing this, when
+best possible
+partners            we reach a j, we ensure that we only consider i with
+Maximum             Fi > Pj . So, now we only need to count i with
+Bitwise OR
+
+Minimal
+                    Gj < Pi < Pj , which can be done using a fenwick tree.
+Increasing
+Graph
+                  • Using coordinate compression on the values in range
+Exam                [L, R], this takes O((R − L + 1) log(R − L + 1)) overall.
+Requirements
+
+Talk That
+Talk                                                                        31 / 40
+   Problem
+  Discussion                                Minimal Increasing Graph
+Final Over
+
+Mex Median
+
+Longest
+strictly
+increasing
+sequence
+
+Knockout
+Miracles
+                Solution (continued)
+Rectangle
+Intersection
+                  • Overall time complexity is therefore
+No Enemy
+
+Make It Zero
+                    T (N) = 2T (N/2) + O(N log N) = O(N log2 N).
+Finding the
+best possible
+partners
+
+Maximum
+Bitwise OR
+
+Minimal
+Increasing
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                               32 / 40
+   Problem
+  Discussion                                          Exam Requirements
+Final Over
+
+Mex Median
+
+Longest
+strictly
+increasing
+sequence
+                Problem
+Knockout        There are N exams where each exam i happens continuously
+Miracles
+                from time Si to Ei . To pass an exam, you need to attend it in
+Rectangle
+Intersection    its entirety. You can only attend non-overlapping exams. To
+No Enemy        graduate, there M requirements which you need to fulfill, each
+Make It Zero    requirement is of the form: pass at least one of exams A or B.
+Finding the
+best possible
+                Constraints: N ≤ 105 , M ≤ 105 .
+partners
+
+Maximum
+Bitwise OR      Author: Vaibhav Gosain
+Minimal
+Increasing
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                                        33 / 40
+   Problem
+  Discussion                                            Exam Requirements
+Final Over
+
+Mex Median
+                Solution
+Longest
+strictly
+increasing        • We can model the decision to attend or not attend each
+sequence
+                    exam as a separate Boolean variable.
+Knockout
+Miracles          • For every requirement A,B, the following boolean
+Rectangle
+Intersection
+                    expression must hold true: A|B .
+No Enemy          • For every pair of exams X,Y that intersect, the following
+Make It Zero        boolean expression must hold true: X ′ |Y ′ .
+Finding the
+best possible     • All such boolean expressions must hold true in order to
+partners
+                    graduate with a valid exam attendance. Hence, the overall
+Maximum
+Bitwise OR          boolean expression which we need to satisfy is of the form:
+Minimal             (A1 |B1 )&(A2 |B2 )&...&(X1′ |Y1′ )&(X2′ |Y2′ )&... which is a
+Increasing
+Graph               boolean expression in conjunctive normal form (2-CNF)
+Exam
+Requirements
+
+Talk That
+Talk                                                                           34 / 40
+   Problem
+  Discussion                                          Exam Requirements
+Final Over
+
+Mex Median      Solution (continued)
+Longest
+strictly
+increasing        • Checking satisfiability for a 2-CNF boolean expression is a
+sequence
+                    well-known problem, also known as 2-satisfiability
+Knockout
+Miracles            (2-SAT): https://en.wikipedia.org/wiki/2-satisfiability .
+Rectangle           This can be solved by modelling the boolean expression as
+Intersection
+                    a graph, and adding implication edges for each ”or”
+No Enemy
+
+Make It Zero
+                    condition in the expression.
+Finding the       • Because there can be O(N 2 ) intersection ranges, there can
+best possible
+partners            be O(N 2 ) ”or” conditions in our boolean expression. To
+Maximum             reduce the number of implication edges in the 2-SAT
+Bitwise OR
+                    graph, we can create dummy segment-tree like nodes
+Minimal
+Increasing          which are responsible for a ”segment” of a contiguous
+Graph
+                    range of exams, sorted by start or end times.
+Exam
+Requirements
+
+Talk That
+Talk                                                                        35 / 40
+   Problem
+  Discussion                                           Exam Requirements
+Final Over
+
+Mex Median
+
+Longest
+strictly
+increasing
+sequence
+                Solution (continued)
+Knockout
+Miracles          • Now for each exam, instead of making direct implication
+Rectangle           edges to other intersecting exams, we can make edges to
+Intersection
+
+No Enemy
+                    O(log N) segment tree dummy nodes which are
+Make It Zero
+                    responsible for ranges of exams which start or end in this
+Finding the
+                    exam’s range. This reduces the number of edges in the
+best possible
+partners
+                    graph to O(N log N) and overall time complexity is also
+Maximum             O(N log N).
+Bitwise OR
+
+Minimal
+Increasing
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                                         36 / 40
+   Problem
+  Discussion                                                Talk That Talk
+Final Over
+
+Mex Median
+
+Longest
+strictly
+increasing
+sequence
+                Problem
+Knockout
+Miracles        Given is a prime p and a threshold k. Consider a binary string
+Rectangle
+Intersection
+                w , where wi = 1 if there exists some 0 ≤ z < p with z 2 = i
+No Enemy        (mod p), and 0 otherwise. Find the number of triples of indices
+Make It Zero    (i, j, k) with j − i = k − j, 1 ≤ j − i ≤ k, and wi = wj = wk .
+Finding the
+best possible
+partners        Author: Harris Leung
+Maximum
+Bitwise OR
+
+Minimal
+Increasing
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                                        37 / 40
+   Problem
+  Discussion                                                 Talk That Talk
+Final Over
+
+Mex Median      Solution
+Longest
+strictly          • Consider some difference value d = j − i.
+increasing
+sequence          • We need 1 ≤ i ≤ p − 1 − 2d.
+Knockout
+Miracles          • Let’s first allow the whole range 1 ≤ i < p and then we’ll
+Rectangle
+Intersection
+                    remove the contribution of all i for which we need a
+No Enemy
+                    wraparound (p − 2d ≤ i < p)
+                              p−1
+Make It Zero      • Let gi = i 2 , and
+Finding the
+best possible
+                    hi = (gi gi+d + gi+d gi+2d + gi+2d gi + 1)/4
+partners
+                  • Note that hi = 1 if wi = wi+d = wi+2d , else hi = 0.
+Maximum
+                  • So, the number of triples for a given d is p−1
+                                                               P
+                                                                 i=1 hi
+Bitwise OR
+
+Minimal             Pp−1 r
+Increasing        •    i=1 i = 0 (mod p) for all 1 ≤ r < p − 1, and p − 1
+Graph
+                    (mod p) for r = p − 1.
+Exam
+Requirements
+
+Talk That
+Talk                                                                         38 / 40
+   Problem
+  Discussion                                              Talk That Talk
+Final Over
+
+Mex Median      Solution(continued)
+Longest                               p−1
+strictly          • gi gi+d = (i(i + d)) 2 = i p−1 + some weighted sum of
+increasing
+sequence            lower non-zero powers of i.
+                    Pp−1
+Knockout
+Miracles
+                  •     i=1 gi gi+d = p − 1 (mod p)
+Rectangle         • Now, we have to just remove the contribution of all
+Intersection
+
+No Enemy
+                    1 ≤ i < p, 1 ≤ d ≤ k with i + 2d ≥ p.
+Make It Zero      • Form a new array A of length 4k. Where A2k−i = gp−i for
+Finding the         1 ≤ i ≤ 2k and A2k+i = gi for 0 ≤ i < 2k
+best possible
+partners          • In this array, we need to find the sum of
+Maximum
+Bitwise OR          Ai Ai+d + Ai+d Ai+2d + Ai+2d Ai + 1 over all i and d
+Minimal             satisfying 0 ≤ i < 2k, 2k ≤ i + 2d < 4k.
+Increasing
+Graph             • This can be done in O(k) using prefix and suffix sums
+Exam
+Requirements
+                    stored for both odd and even indices.
+Talk That
+Talk                                                                        39 / 40
+   Problem
+  Discussion                                                 Talk That Talk
+Final Over
+
+Mex Median
+
+Longest
+strictly
+increasing
+sequence
+
+Knockout
+Miracles
+                Solution(continued)
+Rectangle
+Intersection
+                  • The overall time complexity is O(k log p), for finding the
+No Enemy
+
+Make It Zero
+                    array A.
+Finding the
+best possible
+partners
+
+Maximum
+Bitwise OR
+
+Minimal
+Increasing
+Graph
+
+Exam
+Requirements
+
+Talk That
+Talk                                                                         40 / 40
+

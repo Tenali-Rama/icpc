@@ -1,0 +1,1287 @@
+   Problem
+  Discussion
+                ICPC Kanpur Regional 2019 Solutions
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph
+                                 Setter
+Walk 4 steps
+                          Mohammad Kaykobad
+IPL begins
+                      Hasin Rayhan Dewan Dhruboo
+K-Prob
+                               Anik Sarker
+Weighted
+Necklace
+
+Minimize the                   Tester
+Distance
+
+Beauty and
+                             Suchan Park
+The Array                    Jatin Yadav
+Nicks Landing
+
+                              Editorialist
+                              Jatin Yadav
+                              Anik Sarker
+
+                                                      1 / 42
+   Problem
+  Discussion                                              Is It a Giveaway
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph
+
+Walk 4 steps
+
+IPL begins
+                Problem
+K-Prob
+
+Weighted
+                You are given a range [L, R] in which you choose K random
+Necklace        real numbers. What is the expected value of the number of
+Minimize the
+Distance
+                distinct numbers?
+Beauty and
+The Array
+
+Nicks Landing
+
+
+
+
+                                                                            2 / 42
+   Problem
+  Discussion                                              Is It a Giveaway
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph
+
+Walk 4 steps    Solution
+IPL begins
+
+K-Prob
+                  • If L 6= R, all chosen elements would be distinct as there
+Weighted            are infinite real numbers between L and R. So, the answer
+Necklace
+                    is K .
+Minimize the
+Distance          • If L = R, all chosen elements must be equal to L, so the
+Beauty and
+The Array
+                    answer is 1.
+Nicks Landing
+
+
+
+
+                                                                           3 / 42
+   Problem
+  Discussion                                                        Convolution
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph           Problem
+Walk 4 steps    Given two arrays A[1..n] and B[1..m], Let’s define,
+IPL begins
+
+K-Prob
+                                                n X
+                                                X m
+
+Weighted                        Score(A, B) =             Ai × Bj
+Necklace
+                                                i=1 j=1
+Minimize the
+Distance
+                You will have to -
+Beauty and
+The Array         • perform range additions on both the arrays
+Nicks Landing
+                  • output Score(A, B).
+
+
+
+
+                                                                             4 / 42
+   Problem
+  Discussion                                                                Convolution
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph
+                Solution
+Walk 4 steps
+                  • We can rewrite -
+IPL begins
+                                                  n              m
+K-Prob                                            X              X
+Weighted
+                                  Score(A, B) =           Ai ×         Bj
+Necklace
+                                                    i=1          j=1
+Minimize the
+Distance                                            Pn                        Pm
+                  • Lets keep two variables : f =         i=1 Ai and g =        j=1 Bj .
+Beauty and
+The Array         • For range additions, update f or g .
+Nicks Landing
+                  • For Score(A, B), output f × g .
+
+
+
+
+                                                                                       5 / 42
+   Problem
+  Discussion                                             Prime-partite graph
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph
+
+Walk 4 steps
+
+IPL begins      Problem
+K-Prob          Consider a graph with n nodes 1, 2, . . . n. There is an
+Weighted
+Necklace
+                undirected edge between i and j if and only if i is a prime
+Minimize the    divisor of j or vice-versa. Given Q queries of the form a, b, find
+Distance
+                the shortest distance between a and b in this graph.
+Beauty and
+The Array
+
+Nicks Landing
+
+
+
+
+                                                                                6 / 42
+   Problem
+  Discussion                                             Prime-partite graph
+Is It a
+Giveaway
+
+Convolution
+                Solution
+Prime-partite
+graph
+                  • Let P be the set of primes in [n], and Q = [n] \ P
+Walk 4 steps
+
+IPL begins        • The graph is a bipartite graph, where each edge is
+K-Prob              between a node in P and a node in Q. In any path, the
+Weighted            nodes must alternate between prime and not prime.
+Necklace
+
+Minimize the
+                  • The primes > n2 are connected to no other node.
+Distance
+                  • Let spr be the smallest prime factor of r
+Beauty and
+The Array         • Consider a query a, b.
+Nicks Landing
+                  • If a = b, the answer is 0. Else if either of a or b is a prime
+                    > n2 , the answer is −1.
+
+
+
+                                                                                7 / 42
+   Problem
+  Discussion                                             Prime-partite graph
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite   Solution...
+graph
+
+Walk 4 steps
+                If exactly one of a and b is a prime, let it be a without loss of
+IPL begins
+                generality. The remaining cases are the following:
+K-Prob             1 a and b are both primes:
+Weighted                • If ab ≤ n, the answer is 2 : a → ab → b.
+Necklace
+                        • Else, the answer is 4 : a → 2a → 2 → 2b → b
+Minimize the
+Distance          2   a is a prime but b is not:
+Beauty and              • If a divides b, the answer is 1.
+The Array
+                        • Else if spb × a ≤ n, the answer is 3 :
+Nicks Landing
+                          a → spb × a → spb → b
+                        • Else, the answer is 5 : a → 2a → 2 → 2spb → spb → b
+
+
+
+
+                                                                                8 / 42
+   Problem
+  Discussion                                                Prime-partite graph
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph
+
+Walk 4 steps    Solution...
+IPL begins
+                  3   a and b are both not primes:
+K-Prob
+                        • If gcd(a, b)! = 1, the answer is 2 : a → spgcd(a,b) → b.
+Weighted
+Necklace                • Else if spa × spb ≤ n, the answer is 4 :
+Minimize the              a → spa → spa × spb → spb → b
+Distance                • Else the answer is 6 :
+Beauty and
+The Array
+                          a → spa → 2spa → 2 → 2spb → spb → b
+Nicks Landing
+
+
+
+
+                                                                                     9 / 42
+   Problem
+  Discussion                                                   Walk 4 steps
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph
+
+Walk 4 steps    Problem
+IPL begins
+                You are given a weighted undirected simple graph.
+K-Prob
+
+Weighted
+Necklace        Let f (X ) = number of walks of length 4 such that the
+Minimize the    maximum weight of an edge on the walk is exactly X .
+Distance
+
+Beauty and
+The Array       For each query X , calculate f (X ).
+Nicks Landing
+
+
+
+
+                                                                         10 / 42
+   Problem
+  Discussion                                                     Walk 4 steps
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph
+
+Walk 4 steps
+                Solution
+IPL begins
+
+K-Prob            • Let g (X ) = number of walks of length 4 such that the
+Weighted            maximum weight of an edge on the walk is at most X .
+Necklace
+
+Minimize the      • There can be only 100 distinct X values.
+Distance
+                  • Precompute for all possible g (X ) values.
+Beauty and
+The Array
+
+Nicks Landing
+
+
+
+
+                                                                             11 / 42
+   Problem
+  Discussion                                                  Walk 4 steps
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph
+                Solution
+Walk 4 steps
+
+IPL begins        • For each X , do the following :
+K-Prob
+                  • build an adjacency matrix keeping only the edges having
+Weighted
+Necklace            weight ≤ X .
+Minimize the
+Distance
+                  • Calculate the 4th power of the matrix and sum all the
+Beauty and
+                    elements of the matrix to calculate g (X ).
+The Array
+                  • f (X ) = g (X ) − g (X − 1)
+Nicks Landing
+
+
+
+
+                                                                              12 / 42
+   Problem
+  Discussion                                                         IPL begins
+Is It a
+Giveaway
+
+Convolution
+                Problem
+Prime-partite
+graph
+                There are p cricketers and q footballers to be accomodated in
+Walk 4 steps
+                r rooms, such that:
+IPL begins
+                   • No room is empty.
+K-Prob
+
+Weighted          • A room may contain either only footballers or only
+Necklace
+                    cricketers, not both.
+Minimize the
+Distance          • No room can have exactly 1 cricketer.
+Beauty and
+The Array       Find the number of ways in which the players can be given
+Nicks Landing   rooms. All rooms are considered identical. That is, two ways
+                are distinct if and only if there exist two players who are in the
+                same room in one way but in different rooms in the other.
+
+
+
+                                                                                13 / 42
+   Problem
+  Discussion                                                          IPL begins
+Is It a
+Giveaway
+                Solution
+Convolution       • To answer a query, we can iterate on the number of rooms
+Prime-partite
+graph               occupied by cricketers.
+Walk 4 steps      • Let f (n, k) be the number of ways to divide n cricketers
+IPL begins          into k identical rooms such that no cricketer is alone in a
+K-Prob
+                    room.
+Weighted
+Necklace          • f (n, k) = kf (n − 1, k) + (n − 1)f (n − 2, k − 1), as there
+Minimize the        are two cases:
+Distance
+                      1 If cricketer 1 has exactly one roommate, this gives
+Beauty and
+The Array               (n − 1)f (n − 2, k − 1) ways, as there are n − 1 ways to
+Nicks Landing           choose the roommate and f (n − 2, k − 1) ways for the
+                        other n − 2 cricketers.
+                      2 If cricketer 1 has > 2 roommates, we can first divide the
+                        remaining n − 1 cricketers into k rooms and then assign
+                        cricketer 1 to any of the k rooms. The total number of
+                        ways is kf (n − 1, k)
+                                                                                14 / 42
+   Problem
+  Discussion
+
+
+
+Is It a
+                Solution
+Giveaway
+
+Convolution
+                  • Let g (n, k) be the number of ways to divide n footballers
+Prime-partite       into k identical rooms. It is the same as stirling number of
+graph
+                    second kind.
+Walk 4 steps
+                  • g (n, k) = kg (n − 1, k) + g (n − 1, k − 1), as there are two
+IPL begins
+                    cases:
+K-Prob
+
+Weighted
+                      1    Footballer 1 is alone. This gives g (n − 1, k − 1) ways.
+Necklace              2    Footballer 1 has atleast one roommate. divide the
+Minimize the               remaining n − 1 footballers into k rooms and then assign
+Distance
+                           footballer 1 to any of the k rooms. The total number of
+Beauty and
+The Array
+                           ways is kg (n − 1, k)
+                                                 r
+Nicks Landing                                    X
+                  • The answer to a query is           f (p, k)g (q, r − k)
+                                                 k=0
+
+
+
+
+                                                                                  15 / 42
+   Problem
+  Discussion                                                    IPL begins
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph
+
+Walk 4 steps
+
+IPL begins
+                Analysis
+K-Prob
+
+Weighted          • The precomputation of both f and g takes time O(N 2 )
+Necklace
+
+Minimize the
+                  • Every query takes time O(r )
+Distance
+
+Beauty and
+The Array
+
+Nicks Landing
+
+
+
+
+                                                                            16 / 42
+   Problem
+  Discussion                                                          K-Prob
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph
+
+Walk 4 steps
+
+IPL begins
+
+K-Prob
+                Problem
+Weighted        Given a string S, find for each L, the probability that K
+Necklace
+
+Minimize the
+                random substrings of size L chosen at random are all equal.
+Distance
+
+Beauty and
+The Array
+
+Nicks Landing
+
+
+
+
+                                                                              17 / 42
+   Problem
+  Discussion                                                                     K-Prob
+Is It a
+Giveaway        Solution
+Convolution
+                  • Let t1 , t2 , . . . tr be all the distinct substrings of length L.
+Prime-partite
+graph               Let these have a frequency of f1 , f2P      , . . . fr respectively.
+Walk 4 steps                                                        fi K
+                    Then the answer for L is clearly (n−L+1)             K
+IPL begins
+
+K-Prob
+                  • Let p1 , p2 , . . . pn be indices arranged in lexicographic order
+Weighted            of the suffixes. This ordering can be found using a suffix
+Necklace
+                    array algorithm. You also store the longest common prefix
+Minimize the
+Distance            of the suffixes starting at pi and pi+1 for all i. This array
+Beauty and          of LCP of neighbouring suffixes in the suffix array is called
+The Array
+                    the LCP array.
+Nicks Landing
+                  • Consider the length L substrings ordered lexicographically.
+                    They will follow the same order as the suffix array.
+                  • Strings of length L starting at pi and pi+1 are distinct if
+                    and only if LCP[i] < L.
+                                                                                           18 / 42
+   Problem
+  Discussion                                                            K-Prob
+Is It a
+Giveaway
+                Solution
+Convolution
+
+Prime-partite     • We can maintain equal substrings of length L as a single
+graph
+
+Walk 4 steps
+                    component in a DSU having an edge between i and i + 1
+IPL begins
+                    if and only if LCP[i] ≥ L.
+K-Prob            • Then, the frequencies f1 , . . . fr are same as the sizes of
+Weighted            connected components in this DSU.
+Necklace
+
+Minimize the
+                  • Iterate over L from n to 1, and add all edges
+Distance
+                    corresponding to LCP[i] = L when processing length L.
+Beauty and
+The Array           Also maintain sum of K th powers of sizes of connected
+Nicks Landing       components in the DSU.
+                  • The complexity is O(N log N) for finding the suffix array.
+                    The TL is enough to allow O(N log2 N) suffix array
+                    algorithm also.
+
+                                                                              19 / 42
+   Problem
+  Discussion                                                           K-Prob
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph
+                Solution
+Walk 4 steps
+
+IPL begins        • There is also a solution using Suffix Automaton.
+K-Prob
+                  • We can count the number of occurrence for each ’endpos’
+Weighted
+Necklace            class in its corresponding node.
+Minimize the
+Distance
+                  • Since each ’endpos’ class covers a continuous range over
+Beauty and
+                    length of sub-strings, we can do simple range-updates.
+The Array
+                  • The Complexity is O(N).
+Nicks Landing
+
+
+
+
+                                                                          20 / 42
+   Problem
+  Discussion                                             Weighted Necklace
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph
+
+Walk 4 steps
+                Problem
+IPL begins
+
+K-Prob          There are K different colors of beads. The i th colored beads
+Weighted        have weight wi . For each color, there are infinite beads. Given
+Necklace
+                q queries, each containing an integer S, you have to find the
+Minimize the
+Distance        number of different circular necklaces of n = 2k beads upto
+Beauty and      rotation, with a total weight of S.
+The Array
+
+Nicks Landing
+
+
+
+
+                                                                              21 / 42
+   Problem
+  Discussion                                              Weighted Necklace
+Is It a
+Giveaway
+
+Convolution     Solution
+Prime-partite
+graph             • We can use Burnside’s lemma. The group acting is
+Walk 4 steps        rotation group having elements R0 , R1 , . . . Rn−1 , where Ri
+IPL begins          denotes clockwise rotation by i.
+K-Prob
+                  • Consider one such element Ri . Let g = 2r = gcd(n, i). A
+Weighted
+Necklace            necklace A is fixed by Ri if and only if Aj = A(j+i) mod n
+Minimize the        for all i.
+Distance
+
+Beauty and
+                  • Since we can rotate any number of times, this means
+The Array
+                    Aj = Aj mod g for all j.
+Nicks Landing
+                  • Consider the different groups of indices modulo g . Then
+                    the necklace A is fixed by Ri if and only if, for all groups,
+                    the colors of all beads in that group is the same.
+
+
+                                                                                22 / 42
+   Problem
+  Discussion
+
+
+
+Is It a         Solution
+Giveaway
+
+Convolution       • Let G0 , G1 , . . . G2r −1 be these groups. Each group has size
+Prime-partite       2k−r . Let cj be the color of group j.
+graph                                   X
+Walk 4 steps      • We want 2k−r            wcj = S.
+IPL begins
+                  • Or we want to choose 2r colors with sum of weights equal
+K-Prob                  S
+                    to 2k−r
+Weighted                                                   X
+                                                               x wi . Then we want
+Necklace
+                  • Consider the polynomial W (x) =
+Minimize the
+Distance                                  S            r
+                    the coefficient of x 2k−r in P(x)2 .
+Beauty and
+The Array         • We can precompute first N coefficients of all the
+                                                r
+Nicks Landing
+                    polynomials Qr (x) = P(x)2 in time O(N log2 N) using
+                    the recurrence Qr (x) = Qr −1 (x)2 .
+
+
+
+
+                                                                                23 / 42
+   Problem
+  Discussion
+
+
+
+Is It a
+Giveaway
+                Solution
+Convolution
+
+Prime-partite     • On a query, we iterate over different r such that 2k−r
+graph
+                    divides S.
+Walk 4 steps
+
+IPL begins
+                  • The number of i for which gcd(i, n) = 2r is h(r ) = 2k−r −1
+K-Prob              if r 6= k and 1 if r = k.
+                                    P             S
+Weighted
+                                        h(r )[x 2k−r ]Qr (x)
+Necklace
+                  • The answer is
+Minimize the                                    n
+Distance
+                  • The overall complexity is O(N log2 N) for precomputation
+Beauty and
+The Array           and O(log N) per query, where N is the maximum limit on
+Nicks Landing       the weights, n, and S.
+
+
+
+
+                                                                            24 / 42
+   Problem
+  Discussion                                      Minimize the Distance
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph
+
+Walk 4 steps
+
+IPL begins
+                Problem
+K-Prob
+
+Weighted
+                Given two line segments AB and CD, find minimum distance
+Necklace        between points on the two segments,, i.e. minimum |PQ| over
+Minimize the
+Distance
+                all points P ∈ AB and Q ∈ CD.
+Beauty and
+The Array
+
+Nicks Landing
+
+
+
+
+                                                                         25 / 42
+   Problem
+  Discussion                                       Minimize the Distance
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph
+
+Walk 4 steps
+                Solution
+IPL begins
+
+K-Prob            • Lets forget about segments, solve the problem for lines.
+Weighted
+Necklace
+                  • We can use ’Vector Differentiation‘
+Minimize the      • Let P = A + ab ∗ x, where ab = B − A
+Distance
+
+Beauty and
+                  • Q = C + cd ∗ y , where cd = D − C
+The Array
+
+Nicks Landing
+
+
+
+
+                                                                               26 / 42
+   Problem
+  Discussion                                        Minimize the Distance
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph
+
+Walk 4 steps
+                Solution
+IPL begins
+
+K-Prob            • PQ = P − Q = (A + ab ∗ x) − (C + cd ∗ y )
+Weighted
+Necklace
+                  • PQ = ca + ab ∗ x − cd ∗ y , where ca = A − C
+Minimize the      • |PQ| will be minimum when |PQ|2 is minimum
+Distance
+
+Beauty and
+                  • Let f (x, y ) = |PQ|2 = (ca + ab ∗ x − cd ∗ y )2
+The Array
+
+Nicks Landing
+
+
+
+
+                                                                       27 / 42
+   Problem
+  Discussion                                         Minimize the Distance
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph           Solution
+Walk 4 steps
+                  • Differentiate f w.r.t both x and y .
+IPL begins
+                                         df
+                  • For f to be minimum. dx     df
+K-Prob                                      and dy must be zero.
+Weighted                df
+                  • 0 = dx
+Necklace                   = 2 ∗ ab ∗ (ca + ab ∗ x − cd ∗ y )
+                        df
+                  • 0 = dy
+Minimize the
+Distance
+                           = −2 ∗ cd ∗ (ca + ab ∗ x − cd ∗ y )
+Beauty and        • Simplifying we get,
+The Array
+                       • ab ∗ ca = −ab ∗ ab ∗ x + ab ∗ cd ∗ y
+Nicks Landing
+                       • cd ∗ ca = −cd ∗ ab ∗ x + cd ∗ cd ∗ y
+
+
+
+
+                                                                       28 / 42
+   Problem
+  Discussion                                        Minimize the Distance
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph
+
+Walk 4 steps
+
+IPL begins
+                Solution
+K-Prob            • Two equations with two unknowns x an y :
+Weighted
+Necklace
+                      • ab ∗ ca = −ab ∗ ab ∗ x + ab ∗ cd ∗ y
+                      • cd ∗ ca = −cd ∗ ab ∗ x + cd ∗ cd ∗ y
+Minimize the
+Distance
+                  • We can use Cramer’s rule now.
+Beauty and
+The Array
+
+Nicks Landing
+
+
+
+
+                                                                      29 / 42
+   Problem
+  Discussion                                       Minimize the Distance
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph
+
+Walk 4 steps    Solution
+IPL begins
+
+K-Prob
+                  • However there are several cases to take care of.
+Weighted
+                      • Two lines are parallel (Determinant zero)
+Necklace              • The minimum distance points are outside the segments
+Minimize the
+Distance          • In such cases we need to find for a terminal point its
+Beauty and          minimum distance to the other line segment.
+The Array
+
+Nicks Landing
+
+
+
+
+                                                                               30 / 42
+   Problem
+  Discussion                                      Minimize the Distance
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph
+
+Walk 4 steps    Solution
+IPL begins
+
+K-Prob
+                  • We can find minimum distance between a point and a line
+Weighted            using similar idea of ’Vector Differentiation‘.
+Necklace
+                  • In case the minimum distance point is again outside the
+Minimize the
+Distance            segment, we need to check the distance from the point to
+Beauty and
+The Array
+                    the terminal points of the segment.
+Nicks Landing
+
+
+
+
+                                                                          31 / 42
+   Problem
+  Discussion                                    Minimize the Distance
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph
+
+Walk 4 steps
+
+IPL begins
+                Solution
+K-Prob            • Remember to check for coincident line segment pairs
+Weighted
+Necklace
+                    and zero-length line segments.
+Minimize the      • Also there are ternary search solutions with
+Distance
+                    precomputation and numerical optimizations.
+Beauty and
+The Array
+
+Nicks Landing
+
+
+
+
+                                                                          32 / 42
+   Problem
+  Discussion                                          Beauty and The Array
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph           Problem
+Walk 4 steps
+
+IPL begins                                      m
+                                                X
+K-Prob              Score(p[1..m], q[1..m]) =     (m − i + 1) ∗ p[i] + q[i]
+Weighted                                        i=1
+Necklace
+
+Minimize the      Beauty (p[1..n], q[1..n]) = max1≤i≤j≤n Score(p[i..j], q[i..j])
+Distance
+
+Beauty and      Given two arrays A and B of n integers, you can perform any
+The Array
+                number of simultaneous left circular rotations on both the
+Nicks Landing
+                arrays. Maximize the Beauty value.
+
+
+
+
+                                                                                   33 / 42
+   Problem
+  Discussion                                      Beauty and The Array
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph           Solution
+Walk 4 steps
+                  • Lets assume the left circular rotations are not allowed.
+IPL begins
+                  • Let cSmA(i) = ij=1 A(j)
+                                    P
+K-Prob
+
+                  • ccSmA(i) = ij=1 A(j) × (i − j + 1)
+Weighted
+                                  P
+Necklace
+
+                  • cSmB(i) = ij=1 B(j)
+                                 P
+Minimize the
+Distance
+
+Beauty and        • For a subarray (u, v ), where u ≤ v , we can write :
+The Array
+                    Score(u, v ) = ccSmA(v ) − ccSmA(u − 1) − cSmA(u − 1) ×
+Nicks Landing
+                    v + cSmA(u − 1) × (u − 1) + cSmB(v ) − cSmB(u − 1)
+
+
+
+
+                                                                         34 / 42
+   Problem
+  Discussion                                       Beauty and The Array
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph           Solution
+Walk 4 steps
+
+IPL begins
+                  • We can rewrite Score(u, v ) as :
+K-Prob
+
+Weighted
+                                 Score(u, v ) = mv × xu + cv + cu
+Necklace
+
+Minimize the        where mv = v ,
+Distance
+                    xu = −cSmA(u − 1),
+Beauty and
+The Array           cv = ccSmA(v ) + cSmB(v ),
+Nicks Landing       cu = −ccSmA(u −1)+cSmA(u −1)×(u −1)−cSmB(u −1)
+
+
+
+
+                                                                    35 / 42
+   Problem
+  Discussion                                              Beauty and The Array
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph
+                Solution
+Walk 4 steps
+
+IPL begins
+                  • If we want to find the optimal v for a particular u :
+K-Prob
+                                                  v
+Weighted                            MAX (u) = max Score(u, v )
+Necklace                                         j=u
+Minimize the
+Distance                                              v
+                               MAX (u) = cu + max (mv ∗ xu + cv )
+Beauty and                                       j=u
+The Array
+
+Nicks Landing     • This can be calculated fast using ’Convex Hull Trick‘.
+
+
+
+
+                                                                             36 / 42
+   Problem
+  Discussion                                      Beauty and The Array
+Is It a
+Giveaway
+
+Convolution
+                Solution
+Prime-partite
+graph
+                  • To handle rotation operations, we will need to also
+Walk 4 steps        consider scenarios where u > v , meaning the subarray
+IPL begins          considered is from [u..n] and then again [1..v ].
+                  • Let pSmA(i) = nj=i A(j)
+K-Prob
+                                     P
+Weighted
+                  • ppSmA(i) = nj=i A(j) × (n − j + 1)
+                                  P
+Necklace
+
+                  • pSmB(i) = nj=i B(j)
+Minimize the
+                                P
+Distance
+
+Beauty and        • For a subarray (u, v ), where u > v , we can write :
+The Array
+
+Nicks Landing
+                    Score(u, v ) = ccSmA(v ) + ppSmA(u) + pSmA(u) × v +
+                    cSmB(v ) + pSmB(u)
+                  • Use ’Convex Hull Trick’ similarly to maximize this
+                    expression.
+
+
+                                                                            37 / 42
+   Problem
+  Discussion                                                   Nicks Landing
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph
+                Problem
+Walk 4 steps    Given N persons each having Bi and Pi values. You have to
+IPL begins      answer Q range queries of the form L R. For each range query,
+K-Prob          sort the people in [L...R] according to Bi values and calculate a
+Weighted
+Necklace
+                function based on Pi values in that order.
+Minimize the
+Distance
+                The function is defined as the sum of absolute difference of Pi
+Beauty and
+The Array       values between adjacent odd-positioned persons (OddQ) and
+Nicks Landing   the sum of absolute difference of Pi values between adjacent
+                even-positioned persons (EvenQ).
+
+
+
+
+                                                                              38 / 42
+   Problem
+  Discussion                                                  Nicks Landing
+Is It a
+Giveaway
+
+Convolution
+                Solution
+Prime-partite
+graph
+                  • We don’t need to process OddQ and EvenQ separately.
+Walk 4 steps
+
+IPL begins
+                  • The problem can be reduced to finding the sum of
+K-Prob              absolute difference of Pi between each person and the
+Weighted            person next to the person next to him (if exists).
+Necklace
+
+Minimize the
+                  • To apply traditional MO’s algorithm here, we need a data
+Distance            structure where we can add new element or remove
+Beauty and
+The Array
+                    existing element and maintain active elements in sorted
+Nicks Landing       order to efficiently calculate the function value. We can do
+                    this with SET√ in O(log N). The overall complexity will be
+                    O((N + Q) N log N), which will not pass.
+
+
+
+                                                                             39 / 42
+   Problem
+  Discussion                                                  Nicks Landing
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph           Solution
+Walk 4 steps
+
+IPL begins
+                  • The key observation is : if we sort all the elements in
+K-Prob              sorted order of Bi and create a doubly-linked list-like
+Weighted            structure from them, it allows us to remove an element
+Necklace
+                    from the list in O(1). This idea is also popularly known as
+Minimize the
+Distance            the concept of ’Dancing Link’.
+                                                           √
+Beauty and
+The Array
+                  • Lets group the queries (Lq , Rq ) in O( N) blocks based on
+Nicks Landing       Lq and process the queries block by block.
+
+
+
+
+                                                                            40 / 42
+   Problem
+  Discussion                                                    Nicks Landing
+Is It a
+Giveaway
+
+Convolution
+
+Prime-partite
+graph           Solution
+Walk 4 steps
+
+IPL begins
+                  • We need a linked list containing the elements in
+K-Prob              [LeftEndCurrentBlock , N] sorted according to their Bi values.
+Weighted            This can be built O(N) per block with initial O(N log N)
+Necklace
+                    sorting. It can also be done at just O(N log N) by
+Minimize the
+Distance            processing the blocks from the right to the left.
+Beauty and
+The Array
+                  • Process the queries in a block in decreasing order of Rq .
+Nicks Landing     • Initialize MOLeft = LeftEndCurrentBlock and MORight = N.
+
+
+
+
+                                                                               41 / 42
+   Problem
+  Discussion                                                   Nicks Landing
+Is It a
+Giveaway
+                Solution
+Convolution
+
+Prime-partite     • For each query (Lq , Rq ), first decrease MORight until it
+graph
+                    reaches Rq . Please note, we can remove any element (and
+Walk 4 steps
+                    its effect to MOAns ) from the linked list in O(1).
+IPL begins
+
+K-Prob            • Increase MOLeft until it reaches Lq . Removal of an element
+Weighted            from linked list can be done in O(1) during this process.
+Necklace
+
+Minimize the
+                  • Current MOAns value is the desired output for this query.
+Distance
+                  • Decrease MOLeft until it reaches to LeftEndCurrentBlock .
+Beauty and
+The Array           This can be done in exact reverse way of increasing
+Nicks Landing       MOLeft . Since this rollback operation takes place
+                    subsequently, we can add back the elements in O(1) so
+                    that we reach back the state before MOLeft increased.
+                                                     √
+                  • Overall complexity : O((N + Q) N).
+
+                                                                                42 / 42
+

@@ -1,0 +1,108 @@
+Rank Name                        Score Total time Penalty Institution
+ 1   Cogito Ergo Error             9    22:21:55     15    Indraprastha Institute of Information Technology, Delhi
+ 2   Hold right there Sparky!!     9    25:01:46      7    Indian Institute of Technology Roorkee
+ 3   I_See_AC                      7    12:00:23      2    Indian Institute of Technology Guwahati
+ 4   tesla_protocol                7    13:59:22     6     International Institute of Information Technology, Hyderabad
+ 5   PersistentTriers              6    06:53:03      0    Nirma University
+ 6   Fast_Code_Transform           6    07:41:36      3    Indian Institute of Technology Kharagpur
+ 7   DicTators                     6    13:19:52      6    Satish Chander Dhawan Government College
+ 8   Minimum Spanking Tree         5    03:45:27      2    Indian Institute of Technology, Varanasi
+ 9   FOOLs                         5    04:30:46     1     Birla Institute of Technology and Science
+                                                           Dhirubhai Ambani Institute of Information and Communication
+10   Sizzling_Brownie              5    04:46:47     2
+                                                           Technology, Gandhinagar
+11   Astralix                      5    04:54:47     1     Indian Institute of Technology Dhanbad
+12   Candidate_Noobs               5    04:57:36     1     Birla Institute of Technology & Science Pilani, Hyderabad Campus
+13   black_knights                 5    06:24:21     4     Indian Institute of Technology, Varanasi
+14   CodeDevils                    5    06:43:16     5     Indian Institute of Information Technology, Una
+15   This_World_is_Rotten          5    07:06:31     4     Indian Institute of Technology Roorkee
+16   HardtoCrack                   5    07:11:21     1     Veermata Jijabai Technological Institute, Mumbai
+17   pehla_hi_nahi_hua             5    07:30:50     1     National Institute of Technology, Hamirpur
+18   TheDisciples                  5    07:35:11     3     Indian Institute of Technology Kanpur
+19   segmentree_life               5    07:40:59     4     Birla Institute of Technology & Science Pilani, Goa Campus
+20   Team007                       5    07:43:54     1     Indian Institute of Technology Guwahati
+21   Artificial Stupidity          5    07:44:30     2     Indian Institute of Technology Patna
+22   KGP_Madlads                   5    07:56:34     6     Indian Institute of Technology Kharagpur
+23   TwT                           5    08:41:23     1     National Institute of Technology, Uttarakhand
+24   Black_Bishop                  5    08:42:40     2     National Institute of Technology Karnataka
+25   rave_party                    5    08:44:49     3     Birla Institute of Technology & Science Pilani, Goa Campus
+26   bytes_please                  5    09:21:38     4     Indian Institute of Technology Kanpur
+27   r(e(c(u(r(s(i(o(n))))))))     5    09:43:16     4     Sardar Vallabhbhai National Institute of Technology, Surat
+28   codeaholics                   5    09:47:05     3     Delhi Technological University
+29   ZetaSquad                     5    09:47:42     6     Indian Institute of Technology, Palakkad
+30   ConvexHullCut                 5    09:48:16     4     Indian Institute of Technology Madras
+31   balloonrunners           5   09:57:41   2    Amrita School of Engineering Coimbatore
+32   can_we_do_it_better      5   09:58:28   1    International Institute of Information Technology, Bangalore
+33   Pseudo_Randomly          5   10:06:32   3    University Institute of Engineering and Technology, Punjab University
+34   paxono                   5   10:14:08   3    The LNM Institute of Information Technology, Jaipur
+35   WeBug                    5   11:13:05   6    Indian Institute of Technology, Jodhpur
+36   Hakuna Matata            5   11:14:12   6    Indian Institute of Technology, Hyderabad
+37   Rainbow                  5   11:35:47   4    Kamla Nehru Institute of Technology
+38   JungleBilli              5   11:48:10   8    Maharaja Agrasen Institute Of Technology, Baddi, Himachal Pradesh
+39   trieHard                 5   11:50:45   6    Indian Institute of Technology Indore
+                                                  School of Engineering and Applied Science (SEAS), Ahmedabad
+40   dp nahi aati             5   12:03:18   4
+                                                  University
+41   long_long                5   12:19:03   9    Jaypee Institute of Information Technology
+42   DeadpooL                 5   12:19:41   6    Indian Institute of Information Technology, Lucknow
+43   jetha_ke_jaabaaz         5   12:38:15   6    Delhi Technological University
+44   WeVentureTheConjecture   5   12:39:35   3    International Institute of Information Technology, Hyderabad
+45   plain_maggi              5   12:56:02   4    Indraprastha Institute of Information Technology, Delhi
+46   thecodingcartoon         5   14:21:45   8    BML Munjal University, Gurgaon
+47   &lt;bits/rgb++.hyd&gt;   5   15:20:06   13   Birla Institute of Technology & Science Pilani, Hyderabad Campus
+48   Skullcandy               5   18:29:23   10   Indian Institute of Technology Dhanbad
+49   ScoobyDoo                4   04:14:14   1    Indian Institute of Technology Bombay
+50   Load_Mat_Le              4   06:07:16    2   National Institute of Technology Silchar
+51   Imagine AC               4   06:33:35    3   JC Bose University Of Science And Technology,YMCA
+52   RuntimeTerror            4   06:44:46    4   Indian Institute of Technology Mandi
+53   CallisterFails           4   07:25:31    4   Indian Institute of Information Technology, Allahabad
+54   (char)DivasSasuche       4   07:59:13    4   Walchand College of Engineering, Sangli
+55   kaalla_hit               4   08:01:57   7    University School of Information, Communication and Technology
+56   Fake_Life                4   08:24:34   4    Madan Mohan Malaviya University of Technology Gorakhpur
+57   GlitchPlease             4   08:33:15   4    National Institute of Technology, Durgapur
+58   Max Cut Min Flow         4   09:40:38   5    Indian Institute of Technology Gandhinagar
+59   drs_345                   4   09:48:48    8   Harcourt Butler Technical University, Kanpur
+60   Final_Fantasy             4   09:50:26   6    Birla Institute of Technology Mesra
+61   NodesForNoobs             4   09:54:49   11   Motilal Nehru National Institute of Technology Allahabad
+62   paneer_code_masala        4   09:56:53    7   Vellore Institute of Technology, Vellore
+63   75%attendance             4   10:26:12    8   Ajay Kumar Garg Engineering College
+64   Victus                    4   10:29:20   4    Pune Institute of Computer Technology
+65   faster_than_tourist       4   10:35:41    9   Maulana Azad National Institute of Technology, Bhopal
+66   Lohaar                    4   13:11:58   12   National Institute of Technology Jamshedpur
+67   Strivers                  4   14:14:33   10   Jalpaiguri Government Engineering College
+68   kohra_hi_kohra            4   18:02:10   12   ABES Engineering College
+                                                   Indian Institute of Information Technology, Design and Manufacturing,
+69   GochiBois                 3   02:20:24   1
+                                                   Jabalpur
+70   GangadharHiShaktimanHai   3   03:03:56   1    Ashoka University, Sonepat
+71   redSword                  3   03:54:09   3    Maharaja Surajmal Institute of Technology
+72   the_lazy_panda            3   04:26:24   4    Malaviya National Institute of Technology, Jaipur
+73   Mod Stack                 3   05:41:39   3    Amrita Vishwa Vidyapeetham
+                                                   ABV - Indian Institute of Information Technology and Management
+74   _Bandit                   3   05:49:57   6
+                                                   Gwalior
+75   codeblooded               3   06:14:11   6    Manipal Institute of Technology, Manipal
+76   Losers_420                3   06:18:53   2    Chaitanya Bharathi Institute of Technology
+77   learn from past           3   06:35:17   4    Kalyani Government Engineering College
+78   GrrGrrr                   3   06:46:10   7    Amrita School of Engineering Amritapuri
+79   HeapOverflow              3   07:02:54   9    Indian Institute of Technology Ropar
+80   greedy_kiddy              3   07:16:07   9    Indian Institute of Engineering Science and Technology, Shibpur
+81   theVirgins                3   08:12:20   2    Army Institute of Technology
+                                                   University Institute of Engineering & Technology, CSJM University,
+82   Haki                      3   10:53:27   8
+                                                   Kanpur
+83   AC_addiction              2   02:13:18   1    Manipal University Jaipur
+84   Hash_Include              2   02:42:55   4    National Institute of Technology Tiruchirappalli
+85   WitRedemption             2   02:55:09   4    Bhagwan Parshuram Institute of Technology
+86   Code N Conquer            2   03:43:15   7    Indian Institute of Technology Delhi
+87   broCode                   2   04:36:40   6    International Institute of Information Technology, Naya Raipur
+88   PS2                         2   05:37:42   4   Thapar Institute of Engineering & Technology
+                                                    Swami Keshvanand Institute of Technology Management and
+89   Fight For AC                1   00:17:47   0
+                                                    Gramothan
+     the_accidental_programmer
+90                               1   00:27:59   1   Jamia Millia Islamia
+     s
+91   Whats_In_a_Name             1   00:32:42   1   Shri Ramdeobaba College of Engineering and Management
+92   Champions                   1   00:46:31   2   Indian Institute of Technology Bhubaneswar
+
